@@ -8,5 +8,9 @@ At the side of the strategy panel the player is give 6 ships, 1 submarine, 1 des
 
 ![](https://user-images.githubusercontent.com/55528077/65673415-58641a80-e07d-11e9-8f99-7e125a3c5f51.PNG)
 
-Each of the ships are placed in the grid one at a time, the ships can be placed vertically or horizontally on the grid. To place a ship horizontally the player has to drag and place the ships onto the grid first and then click the rotation button ![](https://user-images.githubusercontent.com/55528077/65674142-a9c0d980-e07e-11e9-8835-9bb7d5edc631.PNG) to rotate the ship by 90 degrees.
+Each of the ships are placed in the grid one at a time, the ships can be placed vertically or horizontally on the grid:
+
+![](https://user-images.githubusercontent.com/55528077/65673496-79c50680-e07d-11e9-806d-a1c2bea986e2.PNG)
+
+To place a ship horizontally the player has to drag and place the ships onto the grid first and then click the rotation button ![](https://user-images.githubusercontent.com/55528077/65674142-a9c0d980-e07e-11e9-8835-9bb7d5edc631.PNG) to rotate the ship by 90 degrees.
 
