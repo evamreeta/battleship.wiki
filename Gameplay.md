@@ -20,4 +20,4 @@ If the player doesn’t like the placement they can click the trash can button !
 
 Then when the player is done with the placement they click the play button and the game starts.
 
-The player has to select a single square on the grid to attack, the player can only attack once per turn. When attacking the point selected by the player to attack is checked to see if a ship is their or not. If it is there the ship that is attacked will show it is hit, if not then it will show as a miss by highlighting that point on the grid.
+The player has to select a single square on the grid to attack this will be shown as one of the ships lunching a missile which would fly to that point selected by the player, the player can only attack once per turn. When attacking the point selected by the player to attack is checked to see if a ship is their or not. If it is there the ship that is attacked will show it is hit by an explosion with the sound effects and some rubble at that point, if not then it will show as a miss by playing a sound of something hitting some water and then highlighting that point on the grid.
