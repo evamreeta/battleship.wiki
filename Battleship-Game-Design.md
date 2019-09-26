@@ -4,7 +4,7 @@
 # This is my team:
 ![](https://user-images.githubusercontent.com/55531663/65670070-3bc4e400-e077-11e9-851c-d54eb15bdac4.jpg)
 
-## [Overview of the Gameplay](https://github.com/evamreeta/battleship/wiki/Overview-of-the-Gameplay)
-## [Game Screen Flow](https://github.com/evamreeta/battleship/wiki/3.-Game-Screen-Flow)
-## [User Interface](https://github.com/evamreeta/battleship/wiki/4.User-Interface)
-## [Gameplay](https://github.com/evamreeta/battleship/wiki/Gameplay)
+## [1. Overview of the Gameplay](https://github.com/evamreeta/battleship/wiki/Overview-of-the-Gameplay)
+## [2. Game Screen Flow](https://github.com/evamreeta/battleship/wiki/3.-Game-Screen-Flow)
+## [3. User Interface](https://github.com/evamreeta/battleship/wiki/4.User-Interface)
+## [4. Gameplay](https://github.com/evamreeta/battleship/wiki/Gameplay)
