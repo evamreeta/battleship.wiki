@@ -14,3 +14,4 @@
 ## [2. Game Screen Flow](https://github.com/evamreeta/battleship/wiki/3.-Game-Screen-Flow)
 ## [3. User Interface](https://github.com/evamreeta/battleship/wiki/4.User-Interface)
 ## [4. Gameplay](https://github.com/evamreeta/battleship/wiki/Gameplay)
+## [6. Assets](https://github.com/evamreeta/battleship/wiki/6.Assets)
