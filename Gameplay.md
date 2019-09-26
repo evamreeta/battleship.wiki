@@ -18,6 +18,7 @@ If the player doesn’t like the placement they can click the trash can button !
 
 ![](https://user-images.githubusercontent.com/55528077/65673416-58641a80-e07d-11e9-94bc-0994a2f500ef.PNG)
 
+Each ship has to be place one box away from each ship at minimum, ships cannot be placed within this area around another ship.
 Then when the player is done with the placement they click the play button and the game starts.
 
 The player has to select a single square on the grid to attack this will be shown as one of the ships lunching a missile which would fly to that point selected by the player, the player can only attack once per turn. When attacking the point selected by the player to attack is checked to see if a ship is their or not.
@@ -26,4 +27,4 @@ If it is there the ship that is attacked will show it is hit by an explosion wit
 
 ![](https://user-images.githubusercontent.com/55528077/65677710-ae888c00-e084-11e9-9722-73bfdba0ef5f.PNG)
 
-To sink a ship the player has to hit the ship on all the spaces it occupies, at which point a large explosion with that area around it being highlighted.
+To sink a ship the player has to hit the ship on all the spaces it occupies, at which point a large explosion with that area around it being highlighted. 
