@@ -1,0 +1,2 @@
+# Battleship Gameplay
+Battleship is a naval warfare-themed multiplayer game. This guessing and strategy game is a one on one battle between players where each player will have 5 types of ships to be placed on a square grid, usually 10x10. 
