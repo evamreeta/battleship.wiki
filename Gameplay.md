@@ -18,3 +18,6 @@ If the player doesn’t like the placement they can click the trash can button !
 
 ![](https://user-images.githubusercontent.com/55528077/65673416-58641a80-e07d-11e9-94bc-0994a2f500ef.PNG)
 
+Then when the player is done with the placement they click the play button and the game starts.
+
+The player has to select a single square on the grid to attack, the player can only attack once per turn. When attacking the point selected by the player to attack is checked to see if a ship is their or not. If it is there the ship that is attacked will show it is hit, if not then it will show as a miss by highlighting that point on the grid.
