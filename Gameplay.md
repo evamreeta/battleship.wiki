@@ -14,5 +14,7 @@ Each of the ships are placed in the grid one at a time, the ships can be placed 
 
 To place a ship horizontally the player has to drag and place the ships onto the grid first and then click the rotation button ![](https://user-images.githubusercontent.com/55528077/65674142-a9c0d980-e07e-11e9-8835-9bb7d5edc631.PNG) to rotate the ship by 90 degrees.
 
-If the player doesn’t like the placement they can click the trash can button to reset the grid, and if the player wants the computer to randomly place the ships for them onto the grid they can click the shuffle button ![](https://user-images.githubusercontent.com/55528077/65674144-aa597000-e07e-11e9-9eb2-ca0e8e700e33.PNG).
+If the player doesn’t like the placement they can click the trash can button ![](https://user-images.githubusercontent.com/55528077/65674145-aa597000-e07e-11e9-8d89-ff206930c3c7.PNG) to reset the grid, and if the player wants the computer to randomly place the ships for them onto the grid they can click the shuffle button ![](https://user-images.githubusercontent.com/55528077/65674144-aa597000-e07e-11e9-9eb2-ca0e8e700e33.PNG).
+
+![](https://user-images.githubusercontent.com/55528077/65673416-58641a80-e07d-11e9-94bc-0994a2f500ef.PNG)
 
