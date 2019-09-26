@@ -4,3 +4,4 @@
 # This is my team:
 ![](https://user-images.githubusercontent.com/55531663/65670070-3bc4e400-e077-11e9-851c-d54eb15bdac4.jpg)
 
+[Overview of the Gameplay](https://github.com/evamreeta/battleship/wiki/Overview-of-the-Gameplay)
